@@ -1,0 +1,47 @@
+[
+  {
+    "cluster": 0,
+    "label": "Engaged Learners",
+    "description": "High engagement time; motivated learners who may need targeted skill practice.",
+    "centroid": {
+      "comprehension": 66.06115226337448,
+      "attention": 67.79979423868313,
+      "focus": 57.59900720164609,
+      "retention": 57.18241255144033,
+      "engagement_time": 99.48199588477367
+    },
+    "avg_score": 62.62,
+    "avg_engagement": 99.48,
+    "count": 1946
+  },
+  {
+    "cluster": 1,
+    "label": "Support-Needed",
+    "description": "Lower average performance \u2014 needs tailored interventions.",
+    "centroid": {
+      "comprehension": 62.44858645627876,
+      "attention": 65.27836949375411,
+      "focus": 53.275299145299144,
+      "retention": 59.699677843524,
+      "engagement_time": 52.351742274819216
+    },
+    "avg_score": 60.56,
+    "avg_engagement": 52.31,
+    "count": 1522
+  },
+  {
+    "cluster": 2,
+    "label": "Focused Achievers",
+    "description": "Highest average performance \u2014 consistent comprehension & attention.",
+    "centroid": {
+      "comprehension": 66.34091205211726,
+      "attention": 77.17011074918567,
+      "focus": 69.14230618892508,
+      "retention": 48.36598697068404,
+      "engagement_time": 65.45602605863192
+    },
+    "avg_score": 64.99,
+    "avg_engagement": 65.47,
+    "count": 1532
+  }
+]

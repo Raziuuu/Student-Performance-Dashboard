@@ -1,0 +1,29 @@
+# Core scientific libraries
+numpy>=1.23
+pandas>=1.5
+
+# Machine learning
+scikit-learn>=1.2
+joblib>=1.2
+
+# Data visualization
+matplotlib>=3.7
+seaborn>=0.12
+plotly>=5.15
+
+# Statistics (optional but useful for correlations, regressions)
+scipy>=1.11
+statsmodels>=0.14
+
+# Notebook & interactive widgets
+jupyterlab>=4.0
+notebook>=7.0
+ipywidgets>=8.0
+
+# File handling
+openpyxl>=3.1   # Excel I/O
+xlrd>=2.0       # Legacy Excel support
+pillow>=10.0    # Image support
+
+# Utilities
+tqdm>=4.65      # Progress bars
